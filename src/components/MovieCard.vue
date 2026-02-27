@@ -30,7 +30,7 @@ defineProps({
     </div>
 
     <router-link :to="`/movies/${movie._id}`" class="btn-view">
-      View
+      View Movie
     </router-link>
   </div>
 </template>

@@ -100,7 +100,7 @@ onMounted(fetchMovie);
             placeholder="Share your thoughts..."
             rows="3"
           ></textarea>
-          <button @click="addComment" :disabled="commentLoading" class="btn-post">
+          <button id="addComment" @click="addComment" :disabled="commentLoading" class="btn-post">
             {{ commentLoading ? 'Posting...' : 'Post Comment' }}
           </button>
         </div>

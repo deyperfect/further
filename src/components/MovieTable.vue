@@ -77,7 +77,7 @@ const saveEdit = async (movieId) => {
       <div class="panel-title">
         <h2>Movie Management</h2>
       </div>
-      <button class="btn-add" @click="showForm = !showForm">
+      <button id="addMovie" class="btn-add" @click="showForm = !showForm">
         {{ showForm ? '✕ Cancel' : '+ Add Movie' }}
       </button>
     </div>
@@ -153,7 +153,7 @@ const saveEdit = async (movieId) => {
                 <td>{{ movie.comments?.length || 0 }}</td>
                 <td class="actions">
                   <router-link :to="`/movies/${movie._id}`" class="act-view">View</router-link>
-                  <button class="act-edit" @click="startEdit(movie)">Edit</button>
+                  <button class="act-edit" @click="startEdit(movie)">Update</button>
                   <button class="act-delete" @click="deleteMovie(movie._id)">Delete</button>
                 </td>
               </template>
